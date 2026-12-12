@@ -1,0 +1,7 @@
+dataset,family,method,context,conditioned,budget,test_regime,before_crps,after_crps,delta_crps,delta_sd,after_mae,n_seeds
+navier_stokes,si,attention,2,False,128,A,0.2141292,0.242592,0.02846271,0.003058949,0.3215215,3
+navier_stokes,si,attention,2,False,128,B,0.5038064,0.4018013,-0.1020051,0.03632842,0.5414316,3
+navier_stokes,si,full,2,False,128,A,0.2141292,0.2390812,0.02495192,0.01184549,0.3172765,3
+navier_stokes,si,full,2,False,128,B,0.5038064,0.402717,-0.1010894,0.05769761,0.5412745,3
+navier_stokes,si,loss_rank,2,False,128,A,0.2141292,0.2404691,0.0263398,0.005962443,0.3186539,3
+navier_stokes,si,loss_rank,2,False,128,B,0.5038064,0.4014725,-0.1023339,0.04420293,0.5410621,3

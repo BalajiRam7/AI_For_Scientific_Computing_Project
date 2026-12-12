@@ -1,0 +1,25 @@
+{
+  "config": {
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "steps": 120,
+    "draws": 12,
+    "em": 8,
+    "train": 12,
+    "test": 12,
+    "examples": 12,
+    "nx": 32
+  },
+  "schedule": [
+    "A",
+    "B",
+    "A",
+    "B"
+  ],
+  "horizon": 3,
+  "lag": 4,
+  "run_name": "definitive_v1"
+}

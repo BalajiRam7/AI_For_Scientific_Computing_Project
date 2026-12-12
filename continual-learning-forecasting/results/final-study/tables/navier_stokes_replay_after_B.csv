@@ -1,0 +1,13 @@
+dataset,family,method,context,conditioned,budget,test_regime,before_crps,after_crps,delta_crps,delta_sd,after_mae,n_seeds
+navier_stokes,si,attention,2,False,128,A,0.2141292,0.242592,0.02846271,0.003058949,0.3215215,3
+navier_stokes,si,attention,2,False,128,B,0.5038064,0.4018013,-0.1020051,0.03632842,0.5414316,3
+navier_stokes,si,finetune,2,False,0,A,0.2141292,0.2593133,0.04518401,0.005750738,0.3427682,3
+navier_stokes,si,finetune,2,False,0,B,0.5038064,0.417122,-0.0866844,0.05767795,0.5610464,3
+navier_stokes,si,full,2,False,128,A,0.2141292,0.2390812,0.02495192,0.01184549,0.3172765,3
+navier_stokes,si,full,2,False,128,B,0.5038064,0.402717,-0.1010894,0.05769761,0.5412745,3
+navier_stokes,si,loss_rank,2,False,128,A,0.2141292,0.2404691,0.0263398,0.005962443,0.3186539,3
+navier_stokes,si,loss_rank,2,False,128,B,0.5038064,0.4014725,-0.1023339,0.04420293,0.5410621,3
+navier_stokes,si,pair,2,False,128,A,0.2141292,0.2459337,0.03180447,0.01127404,0.3265555,3
+navier_stokes,si,pair,2,False,128,B,0.5038064,0.3985594,-0.1052469,0.03522821,0.5358348,3
+navier_stokes,si,ts,2,False,128,A,0.2141292,0.2422967,0.02816748,0.0116004,0.3206239,3
+navier_stokes,si,ts,2,False,128,B,0.5038064,0.404539,-0.09926738,0.05964322,0.54486,3

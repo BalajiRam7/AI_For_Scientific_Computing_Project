@@ -1,0 +1,10 @@
+dataset,regime,parameters
+navier_stokes,A,"{""amplitude"": 0.2, ""wavenumber"": 2, ""tau"": 0.08, ""noise"": 0.35}"
+navier_stokes,B,"{""amplitude"": 1.2, ""wavenumber"": 6, ""tau"": 0.02, ""noise"": 1.2}"
+navier_stokes,C,"{""amplitude"": 0.7, ""wavenumber"": 4, ""tau"": 0.05, ""noise"": 0.7}"
+gaussian,A,"{""mean"": -0.5, ""rho"": 0.75, ""sigma"": 0.18}"
+gaussian,B,"{""mean"": 0.5, ""rho"": 0.75, ""sigma"": 0.18}"
+gaussian,C,"{""mean"": 0.0, ""rho"": 0.45, ""sigma"": 0.26}"
+evolving_gmm,A,"{""speed"": 0.11, ""phase_noise"": 0.08, ""rotation"": 1.0, ""radius"": 1.4, ""center"": [-0.65, 0.15], ""scales"": [0.44, 0.17], ""stick"": 0.92, ""weights"": [0.57, 0.28, 0.15]}"
+evolving_gmm,B,"{""speed"": 0.22, ""phase_noise"": 0.1, ""rotation"": -1.0, ""radius"": 1.9, ""center"": [0.7, -0.2], ""scales"": [0.28, 0.55], ""stick"": 0.77, ""weights"": [0.16, 0.29, 0.55]}"
+evolving_gmm,C,"{""speed"": 0.15, ""phase_noise"": 0.12, ""rotation"": 0.5, ""radius"": 1.6, ""center"": [-0.1, 0.55], ""scales"": [0.3, 0.25], ""stick"": 0.85, ""weights"": [0.3, 0.4, 0.3]}"

@@ -1,0 +1,24 @@
+{
+  "profile": "report",
+  "config": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "steps": 500,
+    "draws": 16,
+    "em": 16,
+    "train": 24,
+    "test": 16,
+    "examples": 16,
+    "nx": 32
+  },
+  "horizon": 4,
+  "lag": 4,
+  "slice_factor": 2,
+  "memory_fields": 128,
+  "scale": 0.9914255142211914
+}

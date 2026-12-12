@@ -1,0 +1,11 @@
+dataset,family,method,context,conditioned,budget,test_regime,before_crps,after_crps,delta_crps,delta_sd,after_mae,n_seeds
+navier_stokes,si,finetune,2,False,0,A,0.2141292,0.2593133,0.04518401,0.005750738,0.3427682,3
+navier_stokes,si,finetune,2,False,0,B,0.5038064,0.417122,-0.0866844,0.05767795,0.5610464,3
+navier_stokes,si,ts,2,False,64,A,0.2141292,0.2446643,0.03053501,0.01566104,0.3242144,3
+navier_stokes,si,ts,2,False,64,B,0.5038064,0.4138423,-0.08996408,0.06211499,0.5568021,3
+navier_stokes,si,ts,2,False,128,A,0.2141292,0.2422967,0.02816748,0.0116004,0.3206239,3
+navier_stokes,si,ts,2,False,128,B,0.5038064,0.404539,-0.09926738,0.05964322,0.54486,3
+navier_stokes,si,ts,2,False,256,A,0.2141292,0.2437913,0.02966203,0.01100254,0.3228142,3
+navier_stokes,si,ts,2,False,256,B,0.5038064,0.4058038,-0.09800258,0.0537619,0.5466692,3
+navier_stokes,si,ts,2,False,512,A,0.2141292,0.2406594,0.02653013,0.0117436,0.3179836,3
+navier_stokes,si,ts,2,False,512,B,0.5038064,0.4072864,-0.09651996,0.06127328,0.5487114,3

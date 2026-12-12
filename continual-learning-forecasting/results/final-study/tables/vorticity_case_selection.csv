@@ -1,0 +1,15 @@
+case,test_index,horizon,method,trajectory_seed,anchor,mae
+prespecified,0,4,before_B,900000,13,0.472554
+prespecified,0,4,finetune,900000,13,0.6103252
+prespecified,0,4,pair,900000,13,0.5419722
+prespecified,0,4,full,900000,13,0.5015582
+prespecified,0,4,ts,900000,13,0.5382559
+prespecified,0,4,loss_rank,900000,13,0.5188169
+prespecified,0,4,attention,900000,13,0.5195933
+max_finetune_full_gap,0,4,before_B,900000,13,0.472554
+max_finetune_full_gap,0,4,finetune,900000,13,0.6103252
+max_finetune_full_gap,0,4,pair,900000,13,0.5419722
+max_finetune_full_gap,0,4,full,900000,13,0.5015582
+max_finetune_full_gap,0,4,ts,900000,13,0.5382559
+max_finetune_full_gap,0,4,loss_rank,900000,13,0.5188169
+max_finetune_full_gap,0,4,attention,900000,13,0.5195933

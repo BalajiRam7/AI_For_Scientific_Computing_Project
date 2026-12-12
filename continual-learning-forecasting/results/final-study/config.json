@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "profile": "T4_5H",
+  "settings": {
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "train": 32,
+    "test": 20,
+    "steps": 280,
+    "scalar_steps": 280,
+    "draws": 16,
+    "em": 10,
+    "train_em": 2,
+    "batch": 6,
+    "eval_batch": 32,
+    "width": 24,
+    "hours": 4.75,
+    "nx": 32,
+    "windows_per_trajectory": 7
+  },
+  "horizon": 4,
+  "ns_lag": 4,
+  "max_context": 4
+}
